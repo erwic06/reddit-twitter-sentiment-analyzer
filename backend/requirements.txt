@@ -1,0 +1,46 @@
+# Web Framework
+fastapi>=0.126.0
+uvicorn[standard]>=0.38.0
+
+# Database
+sqlalchemy>=2.0.45
+asyncpg>=0.31.0
+alembic>=1.17.2
+
+# Cache
+# CHECK: https://pypi.org/project/redis/
+redis>=7.1.0
+
+# ML/NLP (Phase 3-4)
+# CHECK: https://pypi.org/project/transformers/
+transformers>=4.57.3
+# CHECK: https://pypi.org/project/torch/
+torch>=2.9.1
+# CHECK: https://pypi.org/project/prophet/
+prophet>=1.2.1
+# CHECK: https://pypi.org/project/nltk/
+nltk>=3.9.2
+
+# Utilities
+# CHECK: https://pypi.org/project/pydantic/
+pydantic>=2.12.5
+# CHECK: https://pypi.org/project/pydantic-settings/
+pydantic-settings>=2.12.0
+# CHECK: https://pypi.org/project/python-dotenv/
+python-dotenv>=1.2.1
+# CHECK: https://pypi.org/project/apscheduler/
+apscheduler>=3.11.1
+# CHECK: https://pypi.org/project/numpy/
+numpy>=2.4.0
+# CHECK: https://pypi.org/project/pandas/
+pandas>=2.3.3
+# CHECK: https://pypi.org/project/httpx/
+httpx>=0.28.1
+
+# Web Scraping (News sources)
+# CHECK: https://pypi.org/project/beautifulsoup4/
+beautifulsoup4>=4.14.3
+# CHECK: https://pypi.org/project/lxml/
+lxml>=6.0.2
+# CHECK: https://pypi.org/project/feedparser/
+feedparser>=6.0.12
